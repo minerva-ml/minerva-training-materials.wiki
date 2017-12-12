@@ -1,0 +1,1 @@
+This page contains answers to typical problems that one may encounter when working with Minerva.
