@@ -78,3 +78,4 @@ While your environment is activated (check [Setup virtualenv](#virtualenv) secti
 $ cd <minerva/code/path>
 $ pip3 install -r requirements.txt
 ```
+Note that you may want to start exploring notebooks, especially [Fashion MNIST](https://github.com/neptune-ml/minerva/blob/master/resources/fashion_mnist/problems/hello-fashion_mnist.ipynb), while installation proceeds.
