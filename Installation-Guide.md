@@ -3,16 +3,21 @@
 2. Linux OS (Minerva is tested only on Linux machines)
 
 # Get the code
-When in your working directory (writing permission), clone or download [Minerva](https://github.com/neptune-ml/minerva) code. Type:
+Clone or download [Minerva](https://github.com/neptune-ml/minerva) code. Type:
 ```bash
+$ cd your/working/directory
 $ git clone https://github.com/neptune-ml/minerva.git
 ```
+Note that you must have writing permission in your working directory.
 
 # Setup [virtualenv](https://virtualenv.pypa.io/en/stable/) <a name="virtualenv"></a>
 1. Create virtualenv:
 ```bash
+$ cd your/working/dir
 $ virtualenv minerva -p python3.5
 ```
+Note that you must have writing permission in your working directory.
+
 2. Activate newly created environment:
 ```bash
 $ source minerva/bin/activate
