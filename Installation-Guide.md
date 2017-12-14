@@ -8,7 +8,7 @@ When in your working directory (writing permission), clone or download [Minerva]
 $ git clone https://github.com/neptune-ml/minerva.git
 ```
 
-# Setup [virtualenv](https://virtualenv.pypa.io/en/stable/)
+# Setup [virtualenv](https://virtualenv.pypa.io/en/stable/) <a name="virtualenv"></a>
 1. Create virtualenv:
 ```bash
 $ virtualenv minerva -p python3.5
@@ -30,7 +30,7 @@ You should get answer similar to this:
 Minerva uses both [PyTorch](http://pytorch.org/) and [TensorFlow](https://www.tensorflow.org/). These packages comes in two flavors, that is with GPU acceleration and without it. Note, that it is **highly recommended to train your solution on GPU**.
 
 ### Check your CUDA version
-*If you already know your CUDA version go straight to [CUDA](CUDA) section*
+*If you already know your CUDA version go straight to [CUDA](#cuda) section*
 
 There are several ways to get this information:
 1. Type:
@@ -57,7 +57,7 @@ CUDA Version 8.0.61
 
 3. If previous steps didn't work, ask your system administrator for support.
 
-### CUDA
+### CUDA  <a name="cuda"></a>
 1. install [TensorFlow](https://www.tensorflow.org/)
 ```bash
 $ pip3 install tensorflow-gpu==1.2.0
@@ -73,7 +73,7 @@ $ pip3 install tensorflow==1.2.0
 2. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and None CUDA version.
 
 # Install Minerva requirements
-While your environment is activated (check [Setup virtualenv](virtualenv) section), install remaining requirements. Type:
+While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements. Type:
 ```bash
 $ cd <minerva/code/path>
 $ pip3 install -r requirements.txt
