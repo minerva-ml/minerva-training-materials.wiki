@@ -80,7 +80,7 @@ $ pip3 install tensorflow==1.2.0
 # Install Minerva requirements
 While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements. Type:
 ```bash
-$ cd <minerva/code/path>
+$ cd path/to/minerva
 $ pip3 install -r requirements.txt
 ```
 Note that you may want to start exploring notebooks, especially [Fashion MNIST](https://github.com/neptune-ml/minerva/blob/master/resources/fashion_mnist/problems/hello-fashion_mnist.ipynb), while installation proceeds.
