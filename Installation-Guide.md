@@ -13,7 +13,7 @@ Note that you must have writing permission in your working directory.
 # Setup [virtualenv](https://virtualenv.pypa.io/en/stable/) <a name="virtualenv"></a>
 1. Create virtualenv:
 ```bash
-$ cd your/working/dir
+$ cd your/working/directory
 $ virtualenv minerva -p python3.5
 ```
 Note that you must have writing permission in your working directory.
