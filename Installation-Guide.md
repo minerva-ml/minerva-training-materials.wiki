@@ -91,6 +91,6 @@ You may want to consider using [Neptune](https://neptune.ml 'Machine Learning La
 To work with Neptune:
 
 1. Go to https://neptune.ml/ and create your account.
-2. Go to Neptune GUI and create a project called minerva with key MIN.
+2. Go to Neptune Dashboard and create a project called minerva with key MIN.
 
 That's all! Now you may want to go to the [User Guide](https://github.com/neptune-ml/minerva/wiki/User-Guide) to check how to work with Minerva.
