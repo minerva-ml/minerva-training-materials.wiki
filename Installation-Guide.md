@@ -88,4 +88,9 @@ $ pip3 install -r requirements.txt
 
 You may want to consider using [Neptune](https://neptune.ml 'Machine Learning Lab') to train your models. It gives you an access to powerful external resources and allows you to easily track the progress of your experiments. Minerva is fully integrated with Neptune, however Neptune is not required at any point.
 
+To use Neptune:
+
+1. Go to https://neptune.ml/ and create your account.
+2. Go to Neptune GUI and create a project called minerva with key MIN.
+
 That's all! Now you may want to go to the [User Guide](https://github.com/neptune-ml/minerva/wiki/User-Guide) to check how to work with Minerva.
