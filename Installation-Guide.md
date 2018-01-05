@@ -70,7 +70,8 @@ $ pip3 install tensorflow-gpu==1.2.0
 2. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version.
 
 ### no CUDA
-It this case, you will work on your processor. Also, you may want to consider using [Neptune](https://neptune.ml 'Machine Learning Lab') to train your models.
+It this case, you will work on your processor.
+
 1. install [TensorFlow](https://www.tensorflow.org/)
 ```bash
 $ pip3 install tensorflow==1.2.0
@@ -83,4 +84,8 @@ While your environment is activated (check [Setup virtualenv](#virtualenv) secti
 $ cd path/to/minerva
 $ pip3 install -r requirements.txt
 ```
+# Register in Neptune (optional)
+
+You may want to consider using [Neptune](https://neptune.ml 'Machine Learning Lab') to train your models. It gives you an access to powerful external resources and allows you to easily track the progress of your experiments. Minerva is fully integrated with Neptune, however Neptune is not required at any point.
+
 That's all! Now you may want to go to the [User Guide](https://github.com/neptune-ml/minerva/wiki/User-Guide) to check how to work with Minerva.
