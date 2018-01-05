@@ -28,7 +28,7 @@ $ which python
 ```
 You should get answer similar to this:
 ```bash
-./minerva_venv/bin/python`
+./minerva_venv/bin/python
 ```
 
 # Install CUDA-dependent packages
