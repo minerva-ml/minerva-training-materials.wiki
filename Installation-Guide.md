@@ -14,13 +14,13 @@ Note that you must have writing permission in your working directory.
 1. Create virtualenv:
 ```bash
 $ cd your/working/directory
-$ virtualenv minerva -p python3.5
+$ virtualenv minerva_venv -p python3.5
 ```
 Note that you must have writing permission in your working directory.
 
 2. Activate newly created environment:
 ```bash
-$ source minerva/bin/activate
+$ source minerva_venv/bin/activate
 ```
 3. Check if your python is in the Minerva environment. Type:
 ```bash
@@ -28,7 +28,7 @@ $ which python
 ```
 You should get answer similar to this:
 ```bash
-./minerva/bin/python`
+./minerva_venv/bin/python`
 ```
 
 # Install CUDA-dependent packages
