@@ -60,7 +60,7 @@ You should get answer similar to this:
 CUDA Version 8.0.61
 ```
 
-3. If previous steps didn't work, ask your system administrator for support.
+3. If previous steps didn't work, CUDA is probably not installed on your computer. If you want to take advantage on it anyway, ask your system administrator for support.
 
 ### CUDA  <a name="cuda"></a>
 1. install [TensorFlow](https://www.tensorflow.org/)
