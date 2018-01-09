@@ -32,7 +32,7 @@ You should get answer similar to this:
 ```
 
 # Install CUDA-dependent packages
-Minerva uses both [PyTorch](http://pytorch.org/) and [Keras](https://keras.io/) with [TensorFlow](https://www.tensorflow.org/) backend. These packages comes in two flavors, that is with GPU acceleration and without it. Note, that it is **highly recommended to train your solution on GPU**.
+Minerva uses both [PyTorch](http://pytorch.org/) and [Keras](https://keras.io/) with [TensorFlow](https://www.tensorflow.org/) backend. These packages comes in two flavors: with GPU acceleration and without it. Note that it is **highly recommended to train your solution on GPU**.
 
 ### Check your CUDA version
 *If you already know your CUDA version go straight to [CUDA](#cuda) section*
