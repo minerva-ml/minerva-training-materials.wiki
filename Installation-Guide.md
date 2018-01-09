@@ -32,7 +32,7 @@ You should get answer similar to this:
 ```
 
 # Install CUDA-dependent packages
-Minerva uses both [PyTorch](http://pytorch.org/) and [TensorFlow](https://www.tensorflow.org/). These packages comes in two flavors, that is with GPU acceleration and without it. Note, that it is **highly recommended to train your solution on GPU**.
+Minerva uses both [PyTorch](http://pytorch.org/) and [Keras](https://keras.io/) with [TensorFlow](https://www.tensorflow.org/) backend. These packages comes in two flavors, that is with GPU acceleration and without it. Note, that it is **highly recommended to train your solution on GPU**.
 
 ### Check your CUDA version
 *If you already know your CUDA version go straight to [CUDA](#cuda) section*
@@ -67,7 +67,11 @@ CUDA Version 8.0.61
 ```bash
 $ pip3 install tensorflow-gpu==1.2.0
 ```
-2. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version.
+2. Install [Keras](https://keras.io/)
+```bash
+$ pip3 install keras
+```
+3. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version.
 
 ### no CUDA
 It this case, you will work on your processor.
@@ -76,7 +80,11 @@ It this case, you will work on your processor.
 ```bash
 $ pip3 install tensorflow==1.2.0
 ```
-2. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and None CUDA version.
+2. Install [Keras](https://keras.io/)
+```bash
+$ pip3 install keras
+```
+3. install [PyTorch](http://pytorch.org/), by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and None CUDA version.
 
 # Install Minerva requirements
 While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements. Type:
