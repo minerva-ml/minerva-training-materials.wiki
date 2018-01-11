@@ -100,5 +100,9 @@ To work with Neptune:
 
 1. Go to https://neptune.ml/ and create your account.
 2. Go to Neptune Dashboard and create a project called minerva with key MIN.
+3. Any time you want to make sure you are logged in to Neptune, type:
+```bash
+neptune login
+```
 
 That's all! Now you may want to go to the [User Guide](https://github.com/neptune-ml/minerva/wiki/User-Guide) to check how to work with Minerva.
