@@ -94,7 +94,7 @@ $ pip3 install -r requirements.txt
 ```
 # Register in Neptune (optional)
 
-You may want to consider using [Neptune](https://neptune.ml 'Machine Learning Lab') to train your models. It gives you an access to powerful external resources and allows you to easily track the progress of your experiments. Minerva is fully integrated with Neptune, however Neptune is not required at any point.
+You may want to consider using [Neptune](https://neptune.ml 'Machine Learning Lab') to train your models. It gives you an access to powerful external resources and allows you to easily track the progress of your experiments. Minerva is fully integrated with Neptune, however registering in Neptune is not required at any point.
 
 To work with Neptune:
 
