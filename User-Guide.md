@@ -153,7 +153,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```bash
     neptune run -- dry_train --problem fashion_mnist
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes.
     #### For whales problem:
     ```bash
     neptune run -- dry_train --problem whales
