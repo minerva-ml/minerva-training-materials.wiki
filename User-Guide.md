@@ -76,8 +76,8 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     Run time with GPU: about 3 minutes.
 
 ### 1.1.2. Neptune locally
-1. Download data in the same way like for no Neptune support.
-2. Edit `neptune.yaml` file in the same way like for no Neptune support.
+1. Download data in the same way like for [no Neptune support](#111-no-neptune).
+2. Edit `neptune.yaml` file in the same way like for [no Neptune support)(#111-no-neptune).
 3. Type:
     #### For fashion mnist problem:
     ```bash
