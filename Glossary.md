@@ -18,3 +18,7 @@ User submits the task by running a single command. The structure of this command
 #### Task score
 
 Currently, feedback is provided in a binary way: if the final score is very close to the default pipeline implementation, User receives an appropriate praise, if it is not, User is asked to try again.
+
+### Neptune
+
+[Neptune](https://neptune.ml/) is a machine learning lab which gives you an access to powerful external resources and allows you to easily track the progress of your experiments. Minerva is fully integrated with Neptune, however registering in Neptune is not required at any point.
