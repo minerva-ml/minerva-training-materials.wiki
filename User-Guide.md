@@ -43,8 +43,8 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
       #### For whales problem:
       - `data_dir`: `resources/whales/data/`,
       - `solution_dir`: `resources/whales/solution/`.  
-      
-      > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
+
+      Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
     - Comment Cloud setup paths.
 3. Type:
     #### For fashion mnist problem:
@@ -58,7 +58,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     ```
     Run time with GPU: about 3 minutes.
 
-#### If you want to run our pipeline locally and use Neptune to visualize the results:
+### Neptune locally
   1. Edit `neptune.yaml` file in the same way like in point 1.
   2. Type:
 ```bash
@@ -66,7 +66,7 @@ neptune run -- dry_run --problem fashion_mnist
 ```
 Run time with GPU: less than 1 minute. (15 - train)
 
-#### If you want to run our pipeline on the cloud available through Neptune:
+### Neptune's cloud
   1. In `neptune.yaml` file:
     - uncomment `pip-requirements-file` line,
     - comment Local setup paths,
