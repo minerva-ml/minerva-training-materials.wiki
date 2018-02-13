@@ -42,9 +42,10 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
 
       #### For whales problem:
       - `data_dir`: `resources/whales/data/`,
-      - `solution_dir`: `resources/whales/solution/`.  
+      - `solution_dir`: `resources/whales/solution/`.
+      <br>
 
-      Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
+      > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
     - Comment Cloud setup paths.
 3. Type:
     #### For fashion mnist problem:
@@ -59,21 +60,28 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     Run time with GPU: about 3 minutes.
 
 ### Neptune locally
-  1. Edit `neptune.yaml` file in the same way like in point 1.
-  2. Type:
-```bash
-neptune run -- dry_run --problem fashion_mnist
-```
-Run time with GPU: less than 1 minute. (15 - train)
+1. Download data in the same way like for no Neptune support.
+2. Edit `neptune.yaml` file in the same way like for no Neptune support.
+3. Type:
+    #### For fashion mnist problem:
+    ```bash
+    neptune run -- dry_eval --problem fashion_mnist
+    ```
+    Run time with GPU: less than 1 minute.
+    #### For whales problem:
+    ```bash
+    neptune run -- dry_eval --problem whales
+    ```
+    Run time with GPU: about 3 minutes.
 
 ### Neptune's cloud
-  1. In `neptune.yaml` file:
+1. In `neptune.yaml` file:
     - uncomment `pip-requirements-file` line,
     - comment Local setup paths,
     - uncomment Cloud setup paths,
     - `data_dir` path doesn't matter in fashion_mnist problem,
     - set `solution_dir` as `/public/minerva/resources/fashion_mnist/solution`.
-  2. Type:
+2. Type:
 ```bash
 neptune send \
 --environment keras-2.0-gpu-py3 \
