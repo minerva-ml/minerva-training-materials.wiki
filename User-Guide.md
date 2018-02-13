@@ -1,16 +1,85 @@
-# How to work with Minerva?
-## Problem
-Problem is a complex, end-to-end pipeline that leads from raw data to the final score. User starts working on a problem by opening the welcome notebook (for example, [Right Whales Recognition](https://github.com/neptune-ml/minerva/blob/master/resources/whales/tasks/hello-whales.ipynb)). Minerva developers implemented the entire pipeline and divided it into logical pieces. These pieces are called tasks - User's main point of interest.
+Minerva can work in either of two modes:
+* **[Dry mode](#dry-mode)**  
+  In dry mode you can run or train the pipeline to make sure that everything is working correctly.
+* **[Submit mode](#submit-mode)**  
+  Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
 
-## Task
-Task contains a single processing step, such as a ConvNet implementation or a post-processing function. It is presented in its own notebook (for example, [this one](https://github.com/neptune-ml/minerva/blob/master/resources/whales/tasks/task1.ipynb)), where User can find the description of the task, learning objectives, what is expected as a solution and some auxiliary information that should help in the implementation process. Note that User may work on tasks in any order.
+Also, three types of [Neptune](https://github.com/neptune-ml/minerva/wiki/Glossary#neptune) support are available:
+* **No Neptune**  
+  Choose this option if you want to work without Neptune support.
+* **Neptune locally**  
+  Choose this option if you want to run the pipeline locally and use Neptune to visualize the results.
+* **Neptune's cloud**  
+  Choose this option if you want to run the pipeline on the cloud available through Neptune.
 
-Technically, User works on the task by implementing the `solution` function, stub of which is already in the notebook. When the solution is ready, User submits the task and the corresponding part of the pipeline is replaced by the User's implementation. Recall that the entire pipeline is pre-implemented by the Minerva team.
+# Dry mode
 
-User submits the task by running a single command. The structure of this command is explained in detail in the welcome notebook.
+In dry mode you can run or train the pipeline to make sure that everything is working correctly. We provided two dry sub-modes:
+* **[Dry eval](#dry-eval)**  
+  In dry eval sub-mode you can run an existing pipeline and evaluate it.
+* **[Dry train](#dry-train)**  
+  In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
-#### Task score
-Currently, feedback is provided in a binary way: if the final score is very close to the default pipeline implementation, User receives an appropriate praise, if it is not, User is asked to try again.
+## Dry eval
+In dry run mode you can run our pipeline to make sure that everything is working correctly.
 
-## Towards the entire problem re-implementation
-Problem consists of many tasks and User is encouraged to solve all of them. User can work on tasks in any order and eventually re-implement a complex data scientific pipeline.
+### No Neptune
+1. Download data (once):  
+    
+    | fashion mnist | whales |
+    | --- | --- |
+    | Data are downloaded automatically.  | <ul><li>Download file `imgs.zip` from [Right Whale Recognition challenge site on kaggle](https://www.kaggle.com/c/noaa-right-whale-recognition/data) (you must be logged in to kaggle to do that).</li><li>Extract `imgs.zip` to `resources/whales/data/`.</li><li>After that, folder `resources/whales/data/` should contain two elements: file `metadata.csv` and folder `imgs` with images.</li></ul>  |
+
+2. In `neptune.yaml` file:
+    - Comment `pip-requirements-file` line.
+    - Uncomment Local setup paths and set them as follows:
+
+        | | fashion mnist | whales |
+        | --- | --- | --- |
+        | `data_dir` | doesn't matter | `resources/whales/data/` |
+        | `solution_dir` | `resources/fashion_mnist/solution` | `resources/whales/solution/` |
+
+        > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
+    - Comment Cloud setup paths.
+3. Type:
+
+    | fashion mnist | whales |
+    | ```bash
+python main.py -- dry_run --problem fashion_mnist
+``` | banan |
+Run time with GPU: less than 1 minute. (15 - train)
+
+#### If you want to run our pipeline locally and use Neptune to visualize the results:
+  1. Edit `neptune.yaml` file in the same way like in point 1.
+  2. Type:
+```bash
+neptune run -- dry_run --problem fashion_mnist
+```
+Run time with GPU: less than 1 minute. (15 - train)
+
+#### If you want to run our pipeline on the cloud available through Neptune:
+  1. In `neptune.yaml` file:
+    - uncomment `pip-requirements-file` line,
+    - comment Local setup paths,
+    - uncomment Cloud setup paths,
+    - `data_dir` path doesn't matter in fashion_mnist problem,
+    - set `solution_dir` as `/public/minerva/resources/fashion_mnist/solution`.
+  2. Type:
+```bash
+neptune send \
+--environment keras-2.0-gpu-py3 \
+--worker gcp-gpu-medium \
+-- dry_run --problem fashion_mnist
+```
+Run time: *TODO*
+
+
+
+
+
+
+## Dry train
+
+# Submit mode
+
+Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
