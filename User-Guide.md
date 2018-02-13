@@ -21,7 +21,7 @@ In dry mode you can run or train the pipeline to make sure that everything is wo
   In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
 ## Dry eval
-In dry run mode you can run our pipeline to make sure that everything is working correctly.
+In dry eval mode you can run our pipeline to make sure that everything is working correctly.
 
 ### No Neptune
 1. Download data (once):  
@@ -42,16 +42,21 @@ In dry run mode you can run our pipeline to make sure that everything is working
 
       #### For whales problem:
       - `data_dir`: `resources/whales/data/`,
-      - `solution_dir`: `resources/whales/solution/`.
-
+      - `solution_dir`: `resources/whales/solution/`.  
+      
       > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
     - Comment Cloud setup paths.
 3. Type:
-
-    | fashion mnist | whales |
-    | --- | --- |
-    | `python main.py -- dry_eval --problem fashion_mnist` | `python main.py -- dry_eval --problem whales` |
-    | Run time with GPU: less than 1 minute. | Run time with GPU: about 3 minutes. |
+    #### For fashion mnist problem:
+    ```bash
+    python main.py -- dry_eval --problem fashion_mnist
+    ```
+    Run time with GPU: less than 1 minute.
+    #### For whales problem:
+    ```bash
+    python main.py -- dry_eval --problem whales
+    ```
+    Run time with GPU: about 3 minutes.
 
 #### If you want to run our pipeline locally and use Neptune to visualize the results:
   1. Edit `neptune.yaml` file in the same way like in point 1.
