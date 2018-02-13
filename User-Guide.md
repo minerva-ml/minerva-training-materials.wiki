@@ -25,21 +25,26 @@ In dry run mode you can run our pipeline to make sure that everything is working
 
 ### No Neptune
 1. Download data (once):  
-    
-    | fashion mnist | whales |
-    | --- | --- |
-    | Data are downloaded automatically.  | <ul><li>Download file `imgs.zip` from [Right Whale Recognition challenge site on kaggle](https://www.kaggle.com/c/noaa-right-whale-recognition/data) (you must be logged in to kaggle to do that).</li><li>Extract `imgs.zip` to `resources/whales/data/`.</li><li>After that, folder `resources/whales/data/` should contain two elements: file `metadata.csv` and folder `imgs` with images.</li></ul>  |
+    #### For fashion mnist problem:
+    Data are downloaded automatically.
+
+    #### For whales problem:
+    - Download file `imgs.zip` from [Right Whale Recognition challenge site on kaggle](https://www.kaggle.com/c/noaa-right-whale-recognition/data) (you must be logged in to kaggle to do that).
+    - Extract `imgs.zip` to `resources/whales/data/`.
+    - After that, folder `resources/whales/data/` should contain two elements: file `metadata.csv` and folder `imgs` with images.
 
 2. In `neptune.yaml` file:
     - Comment `pip-requirements-file` line.
     - Uncomment Local setup paths and set them as follows:
+      #### For fashion mnist problem:
+      - `data_dir`: doesn't matter,
+      - `solution_dir`: `resources/fashion_mnist/solution`.
 
-        | | fashion mnist | whales |
-        | --- | --- | --- |
-        | `data_dir` | doesn't matter | `resources/whales/data/` |
-        | `solution_dir` | `resources/fashion_mnist/solution` | `resources/whales/solution/` |
+      #### For whales problem:
+      - `data_dir`: `resources/whales/data/`,
+      - `solution_dir`: `resources/whales/solution/`.
 
-        > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
+      > Note: you can also set another `solution_dir` if you previously trained another pipeline instance with use of dry train sub-mode.
     - Comment Cloud setup paths.
 3. Type:
 
