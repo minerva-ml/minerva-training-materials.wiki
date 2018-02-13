@@ -12,18 +12,34 @@ Also, three types of [Neptune](https://github.com/neptune-ml/minerva/wiki/Glossa
 * **Neptune's cloud**  
   Choose this option if you want to run the pipeline on the cloud available through Neptune.
 
-# Dry mode
+This user guide is organized in the following way:
+
+[1. Dry mode](#1-dry-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Dry eval](#11-dry-eval)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.1. No Neptune](#111-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.2. Neptune locally](#112-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3. Neptune's cloud](#113-neptunes-cloud)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Dry train](#12-dry-train)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.1. No Neptune](#121-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.2. Neptune locally](#122-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.3. Neptune's cloud](#123-neptunes-cloud)  
+[2. Submit mode](#2-submit-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. No Neptune](#21-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Neptune locally](#22-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3. Neptune's cloud](#23-neptunes-cloud)
+
+# 1. Dry mode
 
 In dry mode you can run or train the pipeline to make sure that everything is working correctly. We provided two dry sub-modes:
-* **[Dry eval](#dry-eval)**  
+* **[Dry eval](#11-dry-eval)**  
   In dry eval sub-mode you can run an existing pipeline and evaluate it.
 * **[Dry train](#dry-train)**  
   In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
-## Dry eval
+## 1.1. Dry eval
 In dry eval mode you can run our pipeline to make sure that everything is working correctly.
 
-### No Neptune
+### 1.1.1. No Neptune
 1. Download data (once):  
     #### For fashion mnist problem:
     Data are downloaded automatically.
@@ -59,7 +75,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     ```
     Run time with GPU: about 3 minutes.
 
-### Neptune locally
+### 1.1.2. Neptune locally
 1. Download data in the same way like for no Neptune support.
 2. Edit `neptune.yaml` file in the same way like for no Neptune support.
 3. Type:
@@ -74,7 +90,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     ```
     Run time with GPU: about 3 minutes.
 
-### Neptune's cloud
+### 1.1.3. Neptune's cloud
 1. In `neptune.yaml` file:
     - Uncomment `pip-requirements-file` line.
     - Comment Local setup paths.
@@ -100,17 +116,17 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     neptune send \
     --environment pytorch-0.2.0-gpu-py3 \
     --worker gcp-gpu-medium \
-    -- dry_train --problem whales
+    -- dry_eval --problem whales
     ```
     Run time with GPU: *TODO*
 
     > Note: make sure you typed correct `--environment` and `--worker`. If you miss them the script won't run.
 
-## Dry train
+## 1.2. Dry train
 
 In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
-### No Neptune
+### 1.2.1. No Neptune
 
 1. Download data in the same way like for dry eval sub-mode.
 2. *TODO*
@@ -126,7 +142,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```
     Run time with GPU: *TODO*
 
-### Neptune locally
+### 1.2.2. Neptune locally
 
 1. Download data in the same way like for no Neptune support.
 2. Edit `neptune.yaml` file in the same way like for no Neptune support.
@@ -142,12 +158,46 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```
     Run time with GPU: *TODO*
 
-### Neptune's cloud
+### 1.2.3. Neptune's cloud
+1. In `neptune.yaml` file:
+    - Uncomment `pip-requirements-file` line.
+    - Comment Local setup paths.
+    - Uncomment Cloud setup paths and set them as follows:
+      #### For fashion mnist problem:
+      - `data_dir`: doesn't matter,
+      - `solution_dir`: any path started with `/output`, e.g. `/output/fashion_mnist/solution`.
 
-*TODO*
+      #### For whales problem:
+      - `data_dir`: `/public/whales`,
+      - `solution_dir`: any path started with `/output`, e.g. `/output/whales/solution`.
+2. Type:
+    #### For fashion mnist problem:
+    ```bash
+    neptune send \
+    --environment keras-2.0-gpu-py3 \
+    --worker gcp-gpu-medium \
+    -- dry_train --problem fashion_mnist
+    ```
+    Run time with GPU: *TODO*
+    #### For whales problem:
+    ```bash
+    neptune send \
+    --environment pytorch-0.2.0-gpu-py3 \
+    --worker gcp-gpu-medium \
+    -- dry_train --problem whales
+    ```
+    Run time with GPU: *TODO*
 
-# Submit mode
+    > Note: make sure you typed correct `--environment` and `--worker`. If you miss them the script won't run.
 
-*TODO*
+# 2. Submit mode
 
 Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
+
+### 2.1. No Neptune
+
+### 2.2. Neptune locally
+
+### 2.3. Neptune's cloud
+
+*TODO*
