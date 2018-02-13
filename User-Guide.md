@@ -76,8 +76,8 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     Run time with GPU: about 3 minutes.
 
 ### 1.1.2. Neptune locally
-1. Download data in the same way like for [no Neptune support](#111-no-neptune).
-2. Edit `neptune.yaml` file in the same way like for [no Neptune support)(#111-no-neptune).
+1. Download data in the same way as for [no Neptune support](#111-no-neptune).
+2. Edit `neptune.yaml` file in the same way as for [no Neptune support](#111-no-neptune).
 3. Type:
     #### For fashion mnist problem:
     ```bash
@@ -110,7 +110,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     --worker gcp-gpu-medium \
     -- dry_eval --problem fashion_mnist
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: less than 1 minute.
     #### For whales problem:
     ```bash
     neptune send \
@@ -128,8 +128,10 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
 
 ### 1.2.1. No Neptune
 
-1. Download data in the same way like for dry eval sub-mode.
-2. *TODO*
+1. Download data in the same way as for [dry eval sub-mode](#111-no-neptune).
+2. Edit `neptune.yaml` file in the same way as for [dry eval sub-mode](#111-no-neptune) except `solution_dir`. Set `solution_dir` as the local path where the new pipeline instance will be stored, e.g. `output/trained_solution`.
+
+    > Note: make sure that you chose path which doesn't contain a pipeline. Minerva doesn't overwrite existing models.
 3. Type:
     #### For fashion mnist problem:
     ```bash
@@ -144,32 +146,22 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
 
 ### 1.2.2. Neptune locally
 
-1. Download data in the same way like for no Neptune support.
-2. Edit `neptune.yaml` file in the same way like for no Neptune support.
+1. Download data in the same way as for [dry eval sub-mode](#111-no-neptune).
+2. Edit `neptune.yaml` file in the same way as for [no Neptune support](#121-no-neptune).
 3. Type:
     #### For fashion mnist problem:
     ```bash
-    neptune run -- dry_eval --problem fashion_mnist
+    neptune run -- dry_train --problem fashion_mnist
     ```
     Run time with GPU: *TODO*
     #### For whales problem:
     ```bash
-    neptune run -- dry_eval --problem whales
+    neptune run -- dry_train --problem whales
     ```
     Run time with GPU: *TODO*
 
 ### 1.2.3. Neptune's cloud
-1. In `neptune.yaml` file:
-    - Uncomment `pip-requirements-file` line.
-    - Comment Local setup paths.
-    - Uncomment Cloud setup paths and set them as follows:
-      #### For fashion mnist problem:
-      - `data_dir`: doesn't matter,
-      - `solution_dir`: any path started with `/output`, e.g. `/output/fashion_mnist/solution`.
-
-      #### For whales problem:
-      - `data_dir`: `/public/whales`,
-      - `solution_dir`: any path started with `/output`, e.g. `/output/whales/solution`.
+1. Edit `neptune.yaml` file in the same way as for [dry eval sub-mode](#113-neptunes-cloud) except `solution_dir`. Set `solution_dir` as the path in Neptune's cloud where the new pipeline instance will be stored, e.g. `/output/trained_solution`. The path must start with `/output`.
 2. Type:
     #### For fashion mnist problem:
     ```bash
@@ -187,8 +179,6 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     -- dry_train --problem whales
     ```
     Run time with GPU: *TODO*
-
-    > Note: make sure you typed correct `--environment` and `--worker`. If you miss them the script won't run.
 
 # 2. Submit mode
 
