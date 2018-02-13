@@ -44,10 +44,9 @@ In dry run mode you can run our pipeline to make sure that everything is working
 3. Type:
 
     | fashion mnist | whales |
-    | ```bash
-python main.py -- dry_run --problem fashion_mnist
-``` | banan |
-Run time with GPU: less than 1 minute. (15 - train)
+    | --- | --- |
+    | `python main.py -- dry_eval --problem fashion_mnist` | `python main.py -- dry_eval --problem whales` |
+    | Run time with GPU: less than 1 minute. | Run time with GPU: about 3 minutes. |
 
 #### If you want to run our pipeline locally and use Neptune to visualize the results:
   1. Edit `neptune.yaml` file in the same way like in point 1.
