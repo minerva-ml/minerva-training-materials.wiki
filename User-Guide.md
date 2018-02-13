@@ -100,7 +100,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     neptune send \
     --environment pytorch-0.2.0-gpu-py3 \
     --worker gcp-gpu-medium \
-    -- dry_eval --problem whales
+    -- dry_train --problem whales
     ```
     Run time with GPU: *TODO*
 
