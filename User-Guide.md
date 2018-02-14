@@ -1,7 +1,7 @@
 Minerva can work in either of two modes:
-* **[Submit mode](#submit-mode)**  
+* **[Submit mode](#1-submit-mode)**  
   Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
-* **[Dry mode](#dry-mode)**  
+* **[Dry mode](#2-dry-mode)**  
   In dry mode you can run or train the pipeline to make sure that everything is working correctly.
 
 Also, three types of [Neptune](https://github.com/neptune-ml/minerva/wiki/Glossary#neptune) support are available:
