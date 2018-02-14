@@ -1,8 +1,8 @@
 Minerva can work in either of two modes:
-* **[Dry mode](#dry-mode)**  
-  In dry mode you can run or train the pipeline to make sure that everything is working correctly.
 * **[Submit mode](#submit-mode)**  
   Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
+* **[Dry mode](#dry-mode)**  
+  In dry mode you can run or train the pipeline to make sure that everything is working correctly.
 
 Also, three types of [Neptune](https://github.com/neptune-ml/minerva/wiki/Glossary#neptune) support are available:
 * **No Neptune**  
@@ -14,32 +14,44 @@ Also, three types of [Neptune](https://github.com/neptune-ml/minerva/wiki/Glossa
 
 This user guide is organized in the following way:
 
-[1. Dry mode](#1-dry-mode)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1. Dry eval](#11-dry-eval)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.1. No Neptune](#111-no-neptune)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.2. Neptune locally](#112-neptune-locally)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3. Neptune's cloud](#113-neptunes-cloud)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Dry train](#12-dry-train)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.1. No Neptune](#121-no-neptune)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.2. Neptune locally](#122-neptune-locally)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[1.2.3. Neptune's cloud](#123-neptunes-cloud)  
-[2. Submit mode](#2-submit-mode)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.1. No Neptune](#21-no-neptune)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Neptune locally](#22-neptune-locally)  
-&nbsp;&nbsp;&nbsp;&nbsp;[2.3. Neptune's cloud](#23-neptunes-cloud)
+[1. Submit mode](#1-submit-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1. No Neptune](#11-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2. Neptune locally](#12-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Neptune's cloud](#13-neptunes-cloud)
+[2. Dry mode](#2-dry-mode)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1. Dry eval](#21-dry-eval)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1.1. No Neptune](#211-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1.2. Neptune locally](#212-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1.3. Neptune's cloud](#213-neptunes-cloud)  
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Dry train](#22-dry-train)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.1. No Neptune](#221-no-neptune)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.2. Neptune locally](#222-neptune-locally)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2.3. Neptune's cloud](#223-neptunes-cloud)  
 
-# 1. Dry mode
+# 1. Submit mode
+
+Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
+
+### 1.1. No Neptune
+
+### 1.2. Neptune locally
+
+### 1.3. Neptune's cloud
+
+*TODO*
+
+# 2. Dry mode
 
 In dry mode you can run or train the pipeline to make sure that everything is working correctly. We provided two dry sub-modes:
-* **[Dry eval](#11-dry-eval)**  
+* **[Dry eval](#21-dry-eval)**  
   In dry eval sub-mode you can run an existing pipeline and evaluate it.
-* **[Dry train](#dry-train)**  
+* **[Dry train](#22-dry-train)**  
   In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
-## 1.1. Dry eval
+## 2.1. Dry eval
 In dry eval mode you can run our pipeline to make sure that everything is working correctly.
 
-### 1.1.1. No Neptune
+### 2.1.1. No Neptune
 1. Download data (once):  
     #### For fashion mnist problem:
     Data are downloaded automatically.
@@ -75,7 +87,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     ```
     Run time with GPU: about 3 minutes.
 
-### 1.1.2. Neptune locally
+### 2.1.2. Neptune locally
 1. Download data in the same way as for [no Neptune support](#111-no-neptune).
 2. Edit `neptune.yaml` file in the same way as for [no Neptune support](#111-no-neptune).
 3. Type:
@@ -90,7 +102,7 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
     ```
     Run time with GPU: about 3 minutes.
 
-### 1.1.3. Neptune's cloud
+### 2.1.3. Neptune's cloud
 1. In `neptune.yaml` file:
     - Uncomment `pip-requirements-file` line.
     - Comment Local setup paths.
@@ -122,11 +134,11 @@ In dry eval mode you can run our pipeline to make sure that everything is workin
 
     > Note: make sure you typed correct `--environment` and `--worker`. If you miss them the script won't run.
 
-## 1.2. Dry train
+## 2.2. Dry train
 
 In dry train sub-mode you can train a new instance of the pipeline and then evaluate it.
 
-### 1.2.1. No Neptune
+### 2.2.1. No Neptune
 
 1. Download data in the same way as for [dry eval sub-mode](#111-no-neptune).
 2. Edit `neptune.yaml` file in the same way as for [dry eval sub-mode](#111-no-neptune) except `solution_dir`. Set `solution_dir` as the local path where the new pipeline instance will be stored, e.g. `output/trained_solution`.
@@ -144,7 +156,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```
     Run time with GPU: *TODO*
 
-### 1.2.2. Neptune locally
+### 2.2.2. Neptune locally
 
 1. Download data in the same way as for [dry eval sub-mode](#111-no-neptune).
 2. Edit `neptune.yaml` file in the same way as for [no Neptune support](#121-no-neptune).
@@ -160,7 +172,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```
     Run time with GPU: *TODO*
 
-### 1.2.3. Neptune's cloud
+### 2.2.3. Neptune's cloud
 1. Edit `neptune.yaml` file in the same way as for [dry eval sub-mode](#113-neptunes-cloud) except `solution_dir`. Set `solution_dir` as the path in Neptune's cloud where the new pipeline instance will be stored, e.g. `/output/trained_solution`. The path must start with `/output`.
 2. Type:
     #### For fashion mnist problem:
@@ -179,15 +191,3 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     -- dry_train --problem whales
     ```
     Run time with GPU: *TODO*
-
-# 2. Submit mode
-
-Submit mode is the main Minerva mode where you exchange one step from our pipeline with your own solution and train and evaluate the modified model.
-
-### 2.1. No Neptune
-
-### 2.2. Neptune locally
-
-### 2.3. Neptune's cloud
-
-*TODO*
