@@ -17,7 +17,7 @@ This user guide is organized in the following way:
 [1. Submit mode](#1-submit-mode)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1. No Neptune](#11-no-neptune)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.2. Neptune locally](#12-neptune-locally)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Neptune's cloud](#13-neptunes-cloud)
+&nbsp;&nbsp;&nbsp;&nbsp;[1.3. Neptune's cloud](#13-neptunes-cloud)  
 [2. Dry mode](#2-dry-mode)  
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1. Dry eval](#21-dry-eval)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.1.1. No Neptune](#211-no-neptune)  
