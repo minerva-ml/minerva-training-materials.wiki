@@ -220,7 +220,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
 
 ### 2.2.2. Neptune locally
 
-1. Download data in the same way as for [no Neptune support](#221-no-neptune).
+1. Download data in the same way as in [submit mode](#12-neptune-locally).
 2. Edit `neptune.yaml` file in the same way as for [no Neptune support](#221-no-neptune). Remember to set a new `solution_dir`.
 3. Type:
     #### For fashion mnist problem:
