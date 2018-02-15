@@ -73,7 +73,7 @@ Choose this option if you want to work without Neptune support.
     ```bash
     python main.py -- submit --problem fashion_mnist --task_nr 1
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes
     #### For whales problem:
     ```bash
     python main.py -- submit --problem whales --task_nr 1
@@ -93,7 +93,7 @@ Choose this option if you want to run the pipeline locally and use Neptune to vi
     ```bash
     neptune run -- submit --problem fashion_mnist --task_nr 1
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes
     #### For whales problem:
     ```bash
     neptune run -- submit --problem whales --task_nr 1
@@ -123,7 +123,7 @@ Choose this option if you want to run the pipeline on the cloud available throug
     --worker gcp-gpu-medium \
     -- submit --problem fashion_mnist --task_nr 1
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes
     #### For whales problem:
     ```bash
     neptune send \
@@ -211,7 +211,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     ```bash
     python main.py -- dry_train --problem fashion_mnist
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes
     #### For whales problem:
     ```bash
     python main.py -- dry_train --problem whales
@@ -244,7 +244,7 @@ In dry train sub-mode you can train a new instance of the pipeline and then eval
     --worker gcp-gpu-medium \
     -- dry_train --problem fashion_mnist
     ```
-    Run time with GPU: *TODO*
+    Run time with GPU: about 15 minutes
     #### For whales problem:
     ```bash
     neptune send \
