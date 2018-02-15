@@ -14,9 +14,9 @@ Machine learning algorithms are algorithms which are able to learn from data wit
 Deep learning algorithms are, in a nutshell, machine learning algorithms based on artificial neural networks. To learn more about deep learning and its specific ideas like various kinds of neural network layers, optimizers, batch size, epoch, data augmentation, dropout and batch normalization, check:
 * [Deep learning course on Coursera](https://www.coursera.org/specializations/deep-learning) by Andrew Ng
 * [CS231n course](http://cs231n.stanford.edu/) by Stanford University
-* Courses by [fast.ai](http://www.fast.ai/)
+* [Courses](http://www.fast.ai/) by fast.ai
 * [Starting deep learning hands-on: image classification on CIFAR-10](https://blog.deepsense.ai/deep-learning-hands-on-image-classification/) by Piotr Migdał
-* Other blog posts by [deepsense.ai](https://blog.deepsense.ai/)
+* Other [blog posts](https://blog.deepsense.ai/) by deepsense.ai
 * [Feature visualization](https://distill.pub/2017/feature-visualization/) by Distill
 
 Also, if you want to be up-to-date with the newest deep learning ideas and achievements, track posts on platforms like:
@@ -28,7 +28,7 @@ Also, if you want to be up-to-date with the newest deep learning ideas and achie
 ## Python
 
 Python is the main programming language of machine and deep learning solutions worldwide. To learn more about Python, check:
-* Python webpage https://www.python.org/
+* [Python webpage](https://www.python.org/)
 * Any of great Python courses available in Web
 
 Minerva code is written in Python 3.5.
