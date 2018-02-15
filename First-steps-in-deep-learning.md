@@ -65,7 +65,7 @@ PyTorch is a deep learning framework by Facebook, which offers creating and trai
 
 ## Neptune
 
-Neptune is a machine learning lab which we created to make data scientists’ life easier. To learn more about Neptune check:
+Neptune is a machine learning lab which we created to make data scientists’ life easier. To learn more about Neptune, check:
 * [Neptune webpage](https://neptune.ml/)
 * [Blog posts](https://blog.deepsense.ai/) by deepsense.ai
 * Open starters for kaggle competitions [Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/discussion/49231) and [2018 Data Science Bowl](https://www.kaggle.com/c/data-science-bowl-2018/discussion/47590) based on Neptune.
