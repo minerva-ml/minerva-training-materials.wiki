@@ -11,7 +11,7 @@ Machine learning deals with algorithms which are able to _learn_ from data witho
 
 ## Deep learning
 
-Deep learning algorithms are, in a nutshell, machine learning algorithms based on artificial neural networks. To learn more about deep learning and its specific ideas like various kinds of neural network layers, optimizers, batch size, epoch, data augmentation, dropout and batch normalization, check:
+Deep learning is, in a nutshell, machine learning based on artificial neural networks. To learn more about deep learning and its specific ideas like various kinds of neural network layers, optimizers, batch size, epoch, data augmentation, dropout and batch normalization, check:
 * [Deep learning course on Coursera](https://www.coursera.org/specializations/deep-learning) by Andrew Ng
 * [CS231n course](http://cs231n.stanford.edu/) by Stanford University
 * [Courses](http://www.fast.ai/) by fast.ai
