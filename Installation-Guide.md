@@ -1,6 +1,7 @@
 # Prerequisites
 1. Python 3.5
 2. Linux OS (Minerva is tested on Linux machines only)
+3. `libturbojpeg` that speeds-up preprocessing. Installation (on Ubuntu 16.04): `sudo apt install libturbojpeg`
 
 # Get the code
 Clone or download [Minerva](https://github.com/neptune-ml/minerva) code. Type:
