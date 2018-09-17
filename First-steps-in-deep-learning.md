@@ -5,7 +5,7 @@ Here we gather definitions and links related to basic machine and deep learning 
 ## Machine learning
 
 Machine learning deals with algorithms which are able to _learn_ from data without being explicitly programmed. To learn more about machine learning and its specific ideas like train and test set, loss and metric, overfitting and regularization, check:
-* [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) by R2D3 
+* [A visual introduction to machine learning](http://www.r2d3.us/) by R2D3 
 * [Courses](https://mlcourse.ai/) by OpenDataScience
 * [Machine learning course on Coursera](https://www.coursera.org/learn/machine-learning) by Andrew Ng
 * [Machine learning course on YouTube](https://www.youtube.com/playlist?list=PLD63A284B7615313A) by Yaser Abu-Mostafa
