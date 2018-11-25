@@ -58,6 +58,7 @@ Keras is an API on the top of TensorFlow which radically simplifies the work wit
 PyTorch is a deep learning framework by Facebook, which offers creating and training neural networks in a more direct way than TensorFlow. To learn more about PyTorch, check:
 * [PyTorch webpage](http://pytorch.org/)
 * [Blog post on differences between Keras and PyTorch](https://deepsense.ai/keras-or-pytorch/) by deepsense.ai
+* [Blog post on transfer learning with Kerass and PyTorch](https://medium.freecodecamp.org/keras-vs-pytorch-avp-transfer-learning-c8b852c31f02) by deepsense.ai
 * Blog posts on differences between TensorFlow and PyTorch, for example these three:
   * [by Kirill Dubovikov](https://towardsdatascience.com/pytorch-vs-tensorflow-spotting-the-difference-25c75777377b)
   * [by Akarsh Singh](http://codeinpython.com/tutorials/deep-learning-tensorflow-keras-pytorch/)
